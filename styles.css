@@ -4,5 +4,11 @@ body{
 }
 
 h1{
-    color: blue;
+    color: red;
+}
+
+button{
+    background-color: green;
+    color: white;
+    padding: 10px;
 }
